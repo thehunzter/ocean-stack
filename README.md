@@ -34,7 +34,7 @@ Repo private: Cursor cần quyền GitHub tới `thehunzter/ocean-stack`.
 
 ## 3. Gọi `/ocean-mode`
 
-Trong chat, chọn `/ocean-mode` từ menu `/` rồi gõ task. Skill `/architecture`: thiết kế types, signatures, module boundaries trước khi viết code. Skill `/clean-architecture-kmp`: đặt code KMP vào domain / data / presentation.
+Trong chat, chọn `/ocean-mode` từ menu `/` rồi gõ task. Skill `/architecture`: thiết kế types, signatures, module boundaries trước khi viết code. Skill `/clean-architecture-kmp`: đặt code KMP vào domain / data / presentation. Skill `/create-skill`: viết SKILL.md mới theo house style Ocean Stack.
 
 ## 4. Thêm skill mới
 

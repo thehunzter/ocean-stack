@@ -15,6 +15,7 @@ This is the entry skill for the Ocean Stack plugin. Extra playbooks and skills w
 4. Other Ocean Stack skills live at `../<name>/SKILL.md` from this file. Load one only when the task needs it.
    - Types, signatures, which shape → `../architecture/SKILL.md`.
    - KMP layering, new KMP feature, domain/data/presentation, expect/actual → `../clean-architecture-kmp/SKILL.md`. Load architecture first when types are still open.
+   - New SKILL.md in this plugin, /create-skill, "write a skill for" → `../create-skill/SKILL.md`.
 
 ## Playbooks
 
