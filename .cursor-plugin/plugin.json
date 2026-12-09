@@ -1,0 +1,12 @@
+{
+  "name": "ocean-stack",
+  "displayName": "Ocean Stack",
+  "version": "0.1.0",
+  "description": "Personal agent skills for Duong Nguyen's projects.",
+  "author": {
+    "name": "Duong Nguyen"
+  },
+  "homepage": "https://github.com/thehunzter/ocean-stack",
+  "repository": "https://github.com/thehunzter/ocean-stack",
+  "skills": "./skills/"
+}
