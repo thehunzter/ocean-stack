@@ -1,0 +1,16 @@
+{
+  "name": "ocean-stack",
+  "owner": {
+    "name": "Duong Nguyen"
+  },
+  "metadata": {
+    "description": "Personal agent skills for Duong Nguyen."
+  },
+  "plugins": [
+    {
+      "name": "ocean-stack",
+      "source": "./",
+      "description": "Personal agent skills for Duong Nguyen's projects."
+    }
+  ]
+}

@@ -1,50 +1,45 @@
 # Ocean Stack
 
-Plugin Cursor / Grok Build chứa skill cá nhân của Duong Nguyen (`thehunzter`). Dùng lại trên các project của anh, không phải Fashion-AI.
+Plugin chứa skill cá nhân của Duong Nguyen (`thehunzter`). Dùng lại trên các project của anh, không phải Fashion-AI.
 
 Khi đã quen workflow của mình, chạy `/automate-me` hoặc thêm skill vào `skills/` khi học được thói quen mới.
 
-## 1. Test local
+Nguồn sự thật: `skills/<name>/SKILL.md`. Sửa ở đó, rồi chạy `scripts/sync-github-skills.sh` trước khi commit.
 
-Copy (hoặc clone) repo này vào:
+## Cursor
 
-```
-~/.cursor/plugins/local/ocean-stack
-```
+Test local: copy (hoặc clone) repo này vào `~/.cursor/plugins/local/ocean-stack`. Reload (`Developer: Reload Window`), mở **Customize**, kiểm tra **Ocean Stack**.
 
-Cần có:
+Project mới: **Customize** → **Import** / **Add plugin** từ `https://github.com/thehunzter/ocean-stack`. Chọn scope project hoặc user. Repo private: Cursor cần quyền GitHub.
 
-```
-~/.cursor/plugins/local/ocean-stack/
-  .cursor-plugin/plugin.json
-  skills/ocean-mode/SKILL.md
-  README.md
-```
+Gọi `/ocean-mode` từ menu `/`. Skill `/architecture`: types và shape. Skill `/clean-architecture-kmp`: layer KMP. Skill `/create-skill`: viết SKILL.md mới.
 
-Reload Cursor (`Developer: Reload Window`), rồi mở **Customize** và kiểm tra plugin **Ocean Stack** cùng skill `/ocean-mode`.
+## Claude Code
 
-## 2. Cài vào project mới từ GitHub
-
-1. Mở project trong Cursor.
-2. Mở **Customize** trên sidebar.
-3. **Import** / **Add plugin** từ repo: `https://github.com/thehunzter/ocean-stack`
-4. Chọn scope project (hoặc user) rồi Install.
-
-Repo private: Cursor cần quyền GitHub tới `thehunzter/ocean-stack`.
-
-## 3. Gọi `/ocean-mode`
-
-Trong chat, chọn `/ocean-mode` từ menu `/` rồi gõ task. Skill `/architecture`: thiết kế types, signatures, module boundaries trước khi viết code. Skill `/clean-architecture-kmp`: đặt code KMP vào domain / data / presentation. Skill `/create-skill`: viết SKILL.md mới theo house style Ocean Stack.
-
-## 4. Thêm skill mới
-
-Tạo thư mục dưới `skills/`:
+Không có Cursor-only tools trong plugin này.
 
 ```
-skills/ten-skill/SKILL.md
+/plugin marketplace add thehunzter/ocean-stack
+/plugin install ocean-stack@ocean-stack
 ```
 
-Frontmatter bắt buộc:
+Claude Code thêm prefix plugin, nên `/ocean-mode` thành `/ocean-stack:ocean-mode`. Repo private: cần quyền GitHub.
+
+## GitHub Copilot
+
+Không có Copilot marketplace. Copilot coding agent đọc skill trong repo tại `.github/skills/` (symlink tới `skills/`). Cũng đọc `.claude/skills/` và `.agents/skills/`. Không đọc `.cursor/skills`.
+
+Trong project khác (GitHub CLI 2.90+):
+
+```
+gh skill install thehunzter/ocean-stack --all
+```
+
+Hoặc copy/symlink từng `skills/<name>` vào `.github/skills/<name>` của project. Gọi skill bằng mô tả hoặc tên, ví dụ ocean-mode.
+
+## Thêm skill mới
+
+Tạo `skills/ten-skill/SKILL.md` (folder name = `name`):
 
 ```yaml
 ---
@@ -53,4 +48,4 @@ description: Mô tả skill và khi nào dùng.
 ---
 ```
 
-Commit, push. Reload plugin (hoặc refresh marketplace) để skill mới hiện trong `/`. Cách viết prompt: `skills/create-skill/references/prompting.md`.
+Chạy `scripts/sync-github-skills.sh`. Commit, push. Prompt: `skills/create-skill/references/prompting.md`.
