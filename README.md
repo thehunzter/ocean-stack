@@ -34,7 +34,7 @@ Repo private: Cursor cần quyền GitHub tới `thehunzter/ocean-stack`.
 
 ## 3. Gọi `/ocean-mode`
 
-Trong chat, chọn `/ocean-mode` từ menu `/` rồi gõ task.
+Trong chat, chọn `/ocean-mode` từ menu `/` rồi gõ task. Skill `/architecture`: thiết kế types, signatures, module boundaries trước khi viết code.
 
 ## 4. Thêm skill mới
 
