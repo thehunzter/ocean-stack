@@ -53,4 +53,4 @@ description: Mô tả skill và khi nào dùng.
 ---
 ```
 
-Commit, push. Reload plugin (hoặc refresh marketplace) để skill mới hiện trong `/`.
+Commit, push. Reload plugin (hoặc refresh marketplace) để skill mới hiện trong `/`. Cách viết prompt: `skills/create-skill/references/prompting.md`.

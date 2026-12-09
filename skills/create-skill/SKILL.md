@@ -7,6 +7,8 @@ description: "Write a new SKILL.md in the Ocean Stack plugin using this house st
 
 This is house style for skills in this plugin. Cursor's built-in create-skill still exists. When both load, follow this file for path, frontmatter, and landing. Do not write into `~/.cursor/skills-cursor/`.
 
+When wording the request that creates a skill, read [references/prompting.md](references/prompting.md).
+
 ## Write
 
 1. Create `skills/<name>/SKILL.md`. Folder name equals frontmatter `name` (lowercase kebab-case, max 64 chars).
