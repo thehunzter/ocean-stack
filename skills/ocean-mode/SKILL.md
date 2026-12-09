@@ -12,7 +12,9 @@ This is the entry skill for the Ocean Stack plugin. Extra playbooks and skills w
 1. Restate the user's goal in one sentence, then proceed.
 2. Look under `playbooks/` in this skill folder. If a playbook file has real steps and matches the task, open it and follow those steps. Copy the steps into the todolist first.
 3. If no playbook fits, or every matching file is still an empty stub, do the work without a playbook. Do not invent a playbook mid-task.
-4. Other Ocean Stack skills live at `../<name>/SKILL.md` from this file. Load one only when the task needs it. Design before code, types, signatures, module boundaries, or where new code lives → load `../architecture/SKILL.md`.
+4. Other Ocean Stack skills live at `../<name>/SKILL.md` from this file. Load one only when the task needs it.
+   - Types, signatures, which shape → `../architecture/SKILL.md`.
+   - KMP layering, new KMP feature, domain/data/presentation, expect/actual → `../clean-architecture-kmp/SKILL.md`. Load architecture first when types are still open.
 
 ## Playbooks
 
