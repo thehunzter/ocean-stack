@@ -4,7 +4,7 @@ Plugin chứa skill cá nhân của Duong Nguyen (`thehunzter`). Dùng lại tr�
 
 Khi đã quen workflow của mình, chạy `/automate-me` hoặc thêm skill vào `skills/` khi học được thói quen mới.
 
-Nguồn sự thật: `skills/<name>/SKILL.md`. Sửa ở đó, rồi chạy `scripts/sync-github-skills.sh` trước khi commit.
+Nguồn sự thật: `skills/<name>/SKILL.md`. Sửa ở đó, rồi chạy `scripts/sync-github-skills.sh` trước khi commit (làm mới symlink ở `.github/skills/` và `.agents/skills/`).
 
 ## Cursor
 
@@ -36,6 +36,12 @@ gh skill install thehunzter/ocean-stack --all
 ```
 
 Hoặc copy/symlink từng `skills/<name>` vào `.github/skills/<name>` của project. Gọi skill bằng mô tả hoặc tên, ví dụ ocean-mode.
+
+## Devin
+
+Kết nối repo này với Devin. Skill nằm ở `.agents/skills/` (symlink tới `skills/`). Gọi `@skills:ocean-mode`.
+
+Muốn bản local cho Devin CLI: copy hoặc symlink vào `.devin/skills/` (trong project) hoặc `~/.config/devin/skills/`.
 
 ## Thêm skill mới
 
