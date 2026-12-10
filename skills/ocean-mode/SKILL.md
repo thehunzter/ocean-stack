@@ -24,18 +24,20 @@ Do not fan out competing runners, a review panel, a separate investigator, a req
 
 Match the request yourself. Do not ask which path to use.
 
+**TDD.** Bug with a cheap local unit test: commit a failing test that shows the bug, then the fix. Feature with an observable behavior and a cheap test: write that test first, then the code. Skip when the test would be expensive, needs the whole app, or the assertion is unclear. Still reproduce and verify on the real surface when that is the only proof.
+
 **Bug** when something is wrong.
 
 1. Reproduce on the real surface if possible.
 2. Find the root cause from that evidence. Do not ship a guess.
-3. Ship the smallest fix that addresses the cause.
+3. Ship the smallest fix that addresses the cause. Follow **TDD** when it applies.
 4. Verify on the same surface.
 5. Open a PR.
 
 **Feature** when they want new behavior.
 
 1. Name the data shape and types first. Load `../architecture/SKILL.md` when types or placement are still open. Do not spawn an extra agent for that.
-2. Implement that shape.
+2. Implement that shape. Follow **TDD** when it applies.
 3. Verify.
 4. Open a PR.
 
