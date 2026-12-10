@@ -12,7 +12,7 @@ Test local: copy (hoặc clone) repo này vào `~/.cursor/plugins/local/ocean-st
 
 Project mới: **Customize** → **Import** / **Add plugin** từ `https://github.com/thehunzter/ocean-stack`. Chọn scope project hoặc user. Repo private: Cursor cần quyền GitHub.
 
-Gọi `/ocean-mode` từ menu `/`. Skill `/architecture`: types và shape. Skill `/clean-architecture-kmp`: layer KMP. Skill `/create-skill`: viết SKILL.md mới.
+Gọi `/ocean-mode` từ menu `/` (lead, tối đa một implementer, không fan-out mặc định). Skill `/architecture`: types và shape. Skill `/clean-architecture-kmp`: layer KMP. Skill `/create-skill`: viết SKILL.md mới.
 
 ## Claude Code
 
