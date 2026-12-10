@@ -12,7 +12,7 @@ Test local: copy (hoặc clone) repo này vào `~/.cursor/plugins/local/ocean-st
 
 Project mới: **Customize** → **Import** / **Add plugin** từ `https://github.com/thehunzter/ocean-stack`. Chọn scope project hoặc user. Repo private: Cursor cần quyền GitHub.
 
-Gọi `/ocean-mode` từ menu `/` (lead, tối đa một implementer, không fan-out mặc định). Skill `/architecture`: types và shape. Skill `/clean-architecture-kmp`: layer KMP. Skill `/create-skill`: viết SKILL.md mới.
+Gọi `/ocean-mode` từ menu `/` (lead, tối đa một implementer, không fan-out mặc định). Skill `/architecture`: types và shape. Skill `/clean-architecture-kmp`: layer KMP. Skill `/create-skill`: viết SKILL.md mới. Skill `/build-feature`: một feature.
 
 ## Claude Code
 
@@ -39,7 +39,7 @@ Hoặc copy/symlink từng `skills/<name>` vào `.github/skills/<name>` của pr
 
 ## Devin
 
-Kết nối repo này với Devin. Skill nằm ở `.agents/skills/` (symlink tới `skills/`). Gọi `@skills:ocean-mode`.
+Kết nối repo này với Devin. Skill nằm ở `.agents/skills/` (symlink tới `skills/`). Gọi `@skills:ocean-mode` hoặc `@skills:build-feature`.
 
 Muốn bản local cho Devin CLI: copy hoặc symlink vào `.devin/skills/` (trong project) hoặc `~/.config/devin/skills/`.
 
