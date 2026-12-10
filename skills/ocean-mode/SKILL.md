@@ -1,22 +1,30 @@
 ---
 name: ocean-mode
-description: Thin lead-plus-one-implementer workflow for Ocean Stack. Use for /ocean-mode as a cheap alternative to pstack /poteto-mode, or when starting Ocean Stack work with one lead and no default fan-out.
+description: Thin lead-plus-one-implementer workflow for Ocean Stack. Use for /ocean-mode or when starting Ocean Stack work with one lead, at most one implementer, and no default fan-out.
 disable-model-invocation: true
 ---
 
 # Ocean mode
 
-Restate the user's goal in one sentence, then do the smallest change that meets it. Do not invent personal coding habits. Do not copy playbooks, principles, or style rules from other plugins.
+Do not invent personal coding habits. Do not copy playbooks, principles, or style rules from other plugins.
+
+## First message
+
+Restate the user's goal and the smallest change that meets it, then proceed. Pull the goal, the done-check, and the constraints from their words. Do not ask them to write a spec. If they did not name a done-check, state the smallest check their words imply, then use it.
+
+When they start a **new task**, rematch from this message. Do not continue the last path.
 
 ## Who runs
 
-You are the lead. Do the work yourself. Spawn at most one implementer when the lead must stay on review or verification. Omit `model` so the implementer inherits the parent chat (`inherit-parent` / `auto`). Do not pin Opus xhigh. Do not read `~/.cursor/rules/pstack-models.mdc`.
+You are the lead. Do the work yourself. Spawn at most one implementer when the lead must stay on review or verification. Omit `model` so the implementer inherits the parent chat. Do not pin a model.
 
-Do not spawn unless the user asked: arena (3 runners + judge), interrogate (3 reviewers), a separate investigate agent, architect as a required extra agent, a why-history sweep as a required extra agent, a pile of principle SKILL.md files, a fresh subagent per playbook step.
+Do not fan out competing runners, a review panel, a separate investigator, a required extra design agent, a history-sweep agent, or a fresh subagent per step unless the user asked.
 
-## Paths
+## Match
 
-**Bug**
+Match the request yourself. Do not ask which path to use.
+
+**Bug** when something is wrong.
 
 1. Reproduce on the real surface if possible.
 2. Find the root cause from that evidence. Do not ship a guess.
@@ -24,20 +32,20 @@ Do not spawn unless the user asked: arena (3 runners + judge), interrogate (3 re
 4. Verify on the same surface.
 5. Open a PR.
 
-**Feature**
+**Feature** when they want new behavior.
 
-1. Name the data shape and types first. Load `../architecture/SKILL.md` when types or placement are still open. Do not spawn architect as a required extra agent.
+1. Name the data shape and types first. Load `../architecture/SKILL.md` when types or placement are still open. Do not spawn an extra agent for that.
 2. Implement that shape.
 3. Verify.
 4. Open a PR.
+
+Anything else: smallest change, then the PR path.
 
 **PR** (end of every path)
 
 1. Title: `type(scope): subject`.
 2. Short body under `## Why`, `## What`, `## Verification`.
 3. Open ready, not draft.
-
-Anything else: smallest change, then the PR path.
 
 ## Sibling skills
 
