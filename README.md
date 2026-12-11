@@ -41,6 +41,8 @@ Hoặc copy/symlink từng `skills/<name>` vào `.github/skills/<name>` của pr
 
 Kết nối repo này với Devin. Skill nằm ở `.agents/skills/` (symlink tới `skills/`). Gọi `@skills:ocean-mode` hoặc `@skills:build-feature`.
 
+`/build-feature` chạy dưới `/goal`, lead dùng SWE-2.1 (`swe`, free trên Devin Desktop/CLI gói Pro, Max, Teams). Việc phụ giao cho subagent `ocean-stack:fast-helper` (`agents/fast-helper.md`, model `sonnet`, tốn quota). Hết quota thì chuyển sang `ocean-stack:free-helper` (`agents/free-helper.md`, model `swe`). Subagent của plugin chỉ load trên Devin Desktop và Devin CLI; `model` trong `agents/` là tên model của Devin.
+
 Muốn bản local cho Devin CLI: copy hoặc symlink vào `.devin/skills/` (trong project) hoặc `~/.config/devin/skills/`.
 
 ## Thêm skill mới
